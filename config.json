@@ -1,0 +1,84 @@
+{
+  "username": "aqarray-byte",
+  "name": "FATIMA",
+  "color": "pink",
+  "tagline": "Full Stack Engineer  ·  Machine Learning  ·  Deep Learning",
+  "photo": "",
+  "about": {
+    "title": "whoami",
+    "lines": [
+      "Full Stack Engineer",
+      "I build web and mobile apps, from the API to the UI",
+      "AI: Machine Learning & Deep Learning",
+      "Back end: Node.js, Express, MongoDB  ·  Mobile: Flutter",
+      "Always learning, always shipping"
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "items": [
+      "JavaScript",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Flutter",
+      "Dart",
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "HTML & CSS",
+      "REST APIs",
+      "Git"
+    ]
+  },
+  "projects": {
+    "title": "Featured projects",
+    "items": [
+      {
+        "name": "flutter_ecommerce_app",
+        "desc": "Full e-commerce mobile app built with Flutter and a MongoDB back end.",
+        "tags": [
+          "Flutter",
+          "Dart",
+          "MongoDB"
+        ],
+        "url": "https://github.com/Fatima-Asqarray/flutter_ecommerce_app"
+      },
+      {
+        "name": "expressBookReviews",
+        "desc": "Book reviews REST API with Node.js and Express: browse books, register users and post reviews.",
+        "tags": [
+          "Node.js",
+          "Express",
+          "JavaScript"
+        ],
+        "url": "https://github.com/Fatima-Asqarray/expressBookReviews"
+      },
+      {
+        "name": "ai-photo-colorizer",
+        "desc": "AI tool that brings black and white photos back to life in color. Work in progress.",
+        "tags": [
+          "AI",
+          "Python"
+        ],
+        "url": "https://github.com/Fatima-Asqarray/ai-photo-colorizer"
+      },
+      {
+        "name": "More coming soon",
+        "desc": "New full stack projects on the way. Follow me to see what ships next.",
+        "tags": [
+          "Full Stack"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's connect",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/aqarray-byte"
+      }
+    ]
+  }
+}
